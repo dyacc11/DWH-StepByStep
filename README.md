@@ -21,6 +21,7 @@ treeView-beta
     Part_01/
     Part_02/
     Part_03/
+    Part_04/
     README.md
     LICENSE
 ```
@@ -30,6 +31,7 @@ treeView-beta
 - **[Part 1: Data Correction and Generation](./Part_01/)** - Profiling source data, fixing quality issues, and generating consistent test datasets for a simple DWH schema.
 - **[Part 2: Data Simulation and Small Test Datasets](./Part_02/)** - Building a SQL-based data simulator using bitmasks and views to easily manage, test, and debug initial and incremental (SCD Type 1 & 2) ETL loads on small, visually verifiable datasets.
 - **[Part 3: A Simple Data Pipeline](./Part_03/)** - Building the medallion architecture in a single SQLite database: implementing Bronze, Silver, and Gold zones with `UPSERT`/`HDIFF`/`HKEY` change tracking and a dependency-aware load pipeline.
+- **[Part 4: Making a Simple Pipeline Robust, Part 1](./Part_04/)** - Making the Customer pipeline reliable when data is not clean: implementing DLQ, ambiguous dates (AMB), inferred business keys (INF), duplicate business keys (DupBk), input-row deduplication, a single journal (`logCustomer`), and soft delete, with a data simulator for scenarios 20-30.
 
 ## Getting Started
 
@@ -50,6 +52,11 @@ Each part of the series is self-contained and includes its own `README.md` with 
 2. Follow the instructions in its `README.md` (includes a ready-to-use SQLite database with the simulator and all DWH zones).
 3. Read the full article at **[Part_03/docs/Part03.md](./Part_03/docs/Part03.md)**.
 
+**To proceed to Part 4:**
+1. Navigate to the **[Part_04](./Part_04/)** directory.
+2. Follow the instructions in its `README.md` (includes a ready-to-use SQLite database with the simulator, the simple pipeline, and the Customer anomaly objects).
+3. Read the full article at **[Part_04/docs/Part04.md](./Part_04/docs/Part04.md)**.
+
 ## License
 
 This project is distributed under the MIT License. See the [LICENSE](LICENSE) file for details.
@@ -61,4 +68,3 @@ This project is distributed under the MIT License. See the [LICENSE](LICENSE) fi
 ---
 
 *This material is part of a practical guide on building a Data Warehouse and its ETL pipelines, progressing from foundational concepts to advanced implementations.*
-```
